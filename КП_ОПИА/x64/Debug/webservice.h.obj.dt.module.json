@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "КП_ОПИА\\x64\\Debug\\webservice.obj",
+            "outputs": [
+                "КП_ОПИА\\x64\\Debug\\webservice.h.obj.dt.module.json",
+                "КП_ОПИА\\x64\\Debug\\webservice.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
